@@ -1,93 +1,87 @@
 [
   {
-    "loteria": "LA GRANJITA",
+    "loteria": "CALAMAR B",
     "hora": "07:00 PM",
-    "numero": "00",
-    "animal": "Ballena"
-  },
-  {
-    "loteria": "MONJE MILLONARIO",
-    "hora": "07:05 PM",
-    "numero": "05",
-    "animal": "León"
+    "numero": "24",
+    "animal": "Iguana"
   },
   {
     "loteria": "GRANJITA PLUS",
     "hora": "07:10 PM",
-    "numero": "50",
-    "animal": "Canario"
+    "numero": "8",
+    "animal": "Ratón"
+  },
+  {
+    "loteria": "MEGA ANIMAL",
+    "hora": "07:00 PM",
+    "numero": "36",
+    "animal": "Culebra"
   },
   {
     "loteria": "LA RICACHONA",
     "hora": "07:10 PM",
-    "numero": "34",
-    "animal": "Venado"
+    "numero": "33",
+    "animal": "Pescado"
   },
   {
     "loteria": "LOTTO GATO",
     "hora": "07:10 PM",
-    "numero": "11",
-    "animal": "Gato"
-  },
-  {
-    "loteria": "CENTENA PLUS",
-    "hora": "07:15 PM",
-    "numero": "84",
-    "animal": "Koala"
-  },
-  {
-    "loteria": "RULETA ACTIVA",
-    "hora": "07:00 PM",
-    "numero": "30",
-    "animal": "Caimán"
+    "numero": "32",
+    "animal": "Ardilla"
   },
   {
     "loteria": "SELVA PLUS",
     "hora": "07:15 PM",
-    "numero": "43",
-    "animal": "Mariposa"
+    "numero": "22",
+    "animal": "Camello"
+  },
+  {
+    "loteria": "CENTENA PLUS",
+    "hora": "07:15 PM",
+    "numero": "54",
+    "animal": "Grillo"
   },
   {
     "loteria": "PANDA PLUS",
     "hora": "07:30 PM",
-    "numero": "00",
-    "animal": "Ballena"
-  },
-  {
-    "loteria": "EL GUACHARITO MILLONARIO",
-    "hora": "07:30 PM",
-    "numero": "20",
-    "animal": "Cochino"
-  },
-  {
-    "loteria": "GRANJAZO",
-    "hora": "07:30 PM",
-    "numero": "28",
-    "animal": "Zamuro"
-  },
-  {
-    "loteria": "LOTTO ACTIVO RD INT",
-    "hora": "07:30 PM",
-    "numero": "27",
-    "animal": "Perro"
-  },
-  {
-    "loteria": "RULETA ROYAL",
-    "hora": "07:30 PM",
-    "numero": "11",
-    "animal": "Gato"
+    "numero": "48",
+    "animal": "Puercoespin"
   },
   {
     "loteria": "GUACA ACTIVA",
     "hora": "07:30 PM",
-    "numero": "23",
-    "animal": "Cebra"
+    "numero": "21",
+    "animal": "Gallo"
+  },
+  {
+    "loteria": "EL GUACHARITO MILLONARIO",
+    "hora": "07:30 PM",
+    "numero": "17",
+    "animal": "Pavo"
   },
   {
     "loteria": "MEGA GUACA",
     "hora": "07:30 PM",
-    "numero": "66",
-    "animal": "Chacal"
+    "numero": "71",
+    "animal": "Saltamontes"
+  },
+  {
+    "loteria": "LOTTO ACTIVO RD INT",
+    "hora": "07:30 PM",
+    "numero": "06",
+    "animal": "Rana"
+  },
+  {
+    "loteria": "GRANJAZO",
+    "hora": "07:30 PM",
+    "numero": "40",
+    "animal": "Hipopotamo"
+  },
+  {
+    "loteria": "RULETA ROYAL",
+    "hora": "07:30 PM",
+    "numero": "16",
+    "animal": "Oso"
   },
   {
     "loteria": "GATAZO",
@@ -98,32 +92,20 @@
   {
     "loteria": "CENTENA ANIMAL",
     "hora": "08:00 PM",
-    "numero": "05",
-    "animal": "León"
-  },
-  {
-    "loteria": "LOTTO ACTIVO RDOMINICANA",
-    "hora": "08:00 PM",
-    "numero": "10",
-    "animal": "Tigre"
-  },
-  {
-    "loteria": "RULETON PERU",
-    "hora": "08:00 PM",
     "numero": "21",
     "animal": "Gallo"
   },
   {
-    "loteria": "RULETON COLOMBIA",
+    "loteria": "LOTTO ACTIVO RDOMINICANA",
     "hora": "08:00 PM",
-    "numero": "10",
-    "animal": "Tigre"
+    "numero": "07",
+    "animal": "Perico"
   },
   {
-    "loteria": "RULETON VENEZUELA",
+    "loteria": "RULETON PERU",
     "hora": "08:00 PM",
-    "numero": "28",
-    "animal": "Zamuro"
+    "numero": "8",
+    "animal": "Ratón"
   },
   {
     "loteria": "LOTTO LA QUINTA",
@@ -132,225 +114,69 @@
     "animal": "Espátula"
   },
   {
-    "loteria": "GRANJA MILLONARIA",
+    "loteria": "RULETON COLOMBIA",
     "hora": "08:00 PM",
     "numero": "21",
     "animal": "Gallo"
   },
   {
-    "loteria": "MEGA ANIMAL",
+    "loteria": "RULETON VENEZUELA",
     "hora": "08:00 PM",
-    "numero": "20",
-    "animal": "Cochino"
+    "numero": "33",
+    "animal": "Pescado"
   },
   {
-    "loteria": "SELVA PLUS",
-    "hora": "08:15 PM",
-    "numero": "90",
-    "animal": "Huron"
+    "loteria": "GRANJA MILLONARIA",
+    "hora": "08:00 PM",
+    "numero": "19",
+    "animal": "Chivo"
+  },
+  {
+    "loteria": "MEGA ANIMAL",
+    "hora": "08:00 PM",
+    "numero": "5",
+    "animal": "León"
   },
   {
     "loteria": "CENTENA PLUS",
     "hora": "08:15 PM",
-    "numero": "81",
-    "animal": "Foca"
-  },
-  {
-    "loteria": "GRANJAZO",
-    "hora": "08:30 PM",
-    "numero": "05",
-    "animal": "León"
-  },
-  {
-    "loteria": "RULETA ROYAL",
-    "hora": "08:30 PM",
-    "numero": "01",
-    "animal": "Carnero"
-  },
-  {
-    "loteria": "LOTTO ACTIVO RDOMINICANA",
-    "hora": "09:00 PM",
-    "numero": "23",
-    "animal": "Cebra"
-  },
-  {
-    "loteria": "RULETON PERU",
-    "hora": "09:00 PM",
-    "numero": "30",
-    "animal": "Caimán"
-  },
-  {
-    "loteria": "RULETON COLOMBIA",
-    "hora": "09:00 PM",
-    "numero": "33",
-    "animal": "Pescado"
-  },
-  {
-    "loteria": "RULETON VENEZUELA",
-    "hora": "09:00 PM",
-    "numero": "36",
-    "animal": "Culebra"
-  },
-  {
-    "loteria": "MEGA GUACA",
-    "hora": "06:30 PM",
-    "numero": "17",
-    "animal": "Pavo"
-  },
-  {
-    "loteria": "GRANJAZO",
-    "hora": "06:30 PM",
-    "numero": "69",
-    "animal": "Pavo"
-  },
-  {
-    "loteria": "SELVA PLUS",
-    "hora": "06:15 PM",
-    "numero": "87",
-    "animal": "Cabra"
-  },
-  {
-    "loteria": "LOTTO ACTIVO RD INT",
-    "hora": "06:30 PM",
-    "numero": "22",
-    "animal": "Camello"
-  },
-  {
-    "loteria": "RULETA ROYAL",
-    "hora": "06:30 PM",
-    "numero": "13",
-    "animal": "Mono"
-  },
-  {
-    "loteria": "GATAZO",
-    "hora": "06:40 PM",
-    "numero": "59",
-    "animal": "Pantera"
-  },
-  {
-    "loteria": "LOTOANIMALITO",
-    "hora": "07:00 PM",
-    "numero": "27",
-    "animal": "Perro"
-  },
-  {
-    "loteria": "LOTTO PANTERA",
-    "hora": "07:00 PM",
-    "numero": "21",
-    "animal": "Gallo"
-  },
-  {
-    "loteria": "CENTENA ANIMAL",
-    "hora": "07:00 PM",
-    "numero": "36",
-    "animal": "Culebra"
-  },
-  {
-    "loteria": "LOTTO ACTIVO RDOMINICANA",
-    "hora": "07:00 PM",
     "numero": "10",
     "animal": "Tigre"
   },
   {
-    "loteria": "LOTTOMAX",
-    "hora": "07:00 PM",
-    "numero": "1",
-    "animal": "Carnero"
+    "loteria": "SELVA PLUS",
+    "hora": "08:15 PM",
+    "numero": "48",
+    "animal": "Puercoespin"
   },
   {
-    "loteria": "CONDOR GANA",
-    "hora": "07:00 PM",
-    "numero": "37",
-    "animal": "Tortuga"
+    "loteria": "GRANJAZO",
+    "hora": "08:30 PM",
+    "numero": "13",
+    "animal": "Mono"
   },
   {
-    "loteria": "TROPIGANA",
-    "hora": "07:00 PM",
-    "numero": "16",
-    "animal": "Oso"
-  },
-  {
-    "loteria": "FRUITAGANA",
-    "hora": "07:00 PM",
-    "numero": "07",
-    "animal": "Patilla"
-  },
-  {
-    "loteria": "RULETON PERU",
-    "hora": "07:00 PM",
-    "numero": "9",
-    "animal": "Águila"
-  },
-  {
-    "loteria": "RULETON COLOMBIA",
-    "hora": "07:00 PM",
-    "numero": "30",
-    "animal": "Caimán"
-  },
-  {
-    "loteria": "RULETON VENEZUELA",
-    "hora": "07:00 PM",
-    "numero": "17",
-    "animal": "Pavo"
-  },
-  {
-    "loteria": "LOTTO REAL",
-    "hora": "07:00 PM",
-    "numero": "03",
-    "animal": "Ciempiés"
-  },
-  {
-    "loteria": "LOTTO LA QUINTA",
-    "hora": "07:00 PM",
-    "numero": "37",
-    "animal": "Martillo"
-  },
-  {
-    "loteria": "GUACHARO ACTIVO",
-    "hora": "07:00 PM",
-    "numero": "57",
-    "animal": "Pato"
-  },
-  {
-    "loteria": "LOTTO CHAIMA",
-    "hora": "07:00 PM",
-    "numero": "28",
-    "animal": "Zamuro"
-  },
-  {
-    "loteria": "CHANCE ANIMAL",
-    "hora": "07:00 PM",
-    "numero": "16",
-    "animal": "Oso"
-  },
-  {
-    "loteria": "LOTTO ACTIVO",
-    "hora": "07:00 PM",
+    "loteria": "LOTTO ACTIVO RDOMINICANA",
+    "hora": "09:00 PM",
     "numero": "20",
     "animal": "Cochino"
   },
   {
-    "loteria": "GRANJA MILLONARIA",
-    "hora": "07:00 PM",
-    "numero": "33",
-    "animal": "Pescado"
+    "loteria": "RULETON PERU",
+    "hora": "09:00 PM",
+    "numero": "22",
+    "animal": "Camello"
   },
   {
-    "loteria": "CALAMAR A",
-    "hora": "07:00 PM",
-    "numero": "36",
-    "animal": "Culebra"
+    "loteria": "RULETON COLOMBIA",
+    "hora": "09:00 PM",
+    "numero": "25",
+    "animal": "Gallina"
   },
   {
-    "loteria": "CALAMAR B",
-    "hora": "07:00 PM",
-    "numero": "24",
-    "animal": "Iguana"
-  },
-  {
-    "loteria": "MEGA ANIMAL",
-    "hora": "07:00 PM",
-    "numero": "36",
-    "animal": "Culebra"
+    "loteria": "RULETON VENEZUELA",
+    "hora": "09:00 PM",
+    "numero": "1",
+    "animal": "Carnero"
   }
 ]
