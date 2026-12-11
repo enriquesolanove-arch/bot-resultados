@@ -190,5 +190,17 @@
     "hora": "09:00 PM",
     "numero": "16",
     "animal": "Oso"
+  },
+  {
+    "loteria": "MONJE MILLONARIO",
+    "hora": "06:05 PM",
+    "numero": "34",
+    "animal": "Venado"
+  },
+  {
+    "loteria": "CALAMAR B",
+    "hora": "06:00 PM",
+    "numero": "36",
+    "animal": "Culebra"
   }
 ]
