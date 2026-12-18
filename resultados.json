@@ -820,5 +820,17 @@
     "hora": "06:10 PM",
     "numero": "06",
     "animal": "Rana"
+  },
+  {
+    "loteria": "TROPIGANA",
+    "hora": "07:00 PM",
+    "numero": "05",
+    "animal": "León"
+  },
+  {
+    "loteria": "FRUITAGANA",
+    "hora": "07:00 PM",
+    "numero": "28",
+    "animal": "Coco"
   }
 ]
