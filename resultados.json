@@ -832,5 +832,17 @@
     "hora": "06:15 PM",
     "numero": "40",
     "animal": "Avispa"
+  },
+  {
+    "loteria": "CONDOR GANA",
+    "hora": "07:00 PM",
+    "numero": "66",
+    "animal": "Lobo"
+  },
+  {
+    "loteria": "MEGA ANIMAL",
+    "hora": "07:00 PM",
+    "numero": "8",
+    "animal": "Ratón"
   }
 ]
