@@ -910,5 +910,23 @@
     "hora": "07:00 PM",
     "numero": "30",
     "animal": "Caimán"
+  },
+  {
+    "loteria": "CALAMAR A",
+    "hora": "07:00 PM",
+    "numero": "01",
+    "animal": "Carnero"
+  },
+  {
+    "loteria": "CALAMAR B",
+    "hora": "07:00 PM",
+    "numero": "57",
+    "animal": "Pato"
+  },
+  {
+    "loteria": "MEGA ANIMAL",
+    "hora": "08:00 PM",
+    "numero": "10",
+    "animal": "Tigre"
   }
 ]
