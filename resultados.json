@@ -616,5 +616,11 @@
     "hora": "06:40 PM",
     "numero": "10",
     "animal": "Tigre"
+  },
+  {
+    "loteria": "MONJE MILLONARIO",
+    "hora": "07:05 PM",
+    "numero": "61",
+    "animal": "Panda"
   }
 ]
