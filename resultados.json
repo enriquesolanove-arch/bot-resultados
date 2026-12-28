@@ -814,5 +814,11 @@
     "hora": "06:40 PM",
     "numero": "25",
     "animal": "Gallina"
+  },
+  {
+    "loteria": "MEGA ANIMAL",
+    "hora": "08:00 PM",
+    "numero": "12",
+    "animal": "Caballo"
   }
 ]
