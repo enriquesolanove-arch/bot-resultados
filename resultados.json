@@ -388,5 +388,17 @@
     "hora": "04:40 PM",
     "numero": "56",
     "animal": "Tiburon"
+  },
+  {
+    "loteria": "LOTTO ACTIVO",
+    "hora": "07:00 PM",
+    "numero": "31",
+    "animal": "Lapa"
+  },
+  {
+    "loteria": "RULETA ACTIVA",
+    "hora": "07:00 PM",
+    "numero": "18",
+    "animal": "Burro"
   }
 ]
